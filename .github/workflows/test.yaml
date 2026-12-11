@@ -10,6 +10,6 @@ jobs:
          - name: HCL DevOps Test WebUI
            uses: HCL-TECH-SOFTWARE/devops-test-web-action@main
            with:
-            workspace: C:\Users\preethi.as\HCL\devopstest\workspace
+            workspace: C:\\Users\\preethi.as\\HCL\\devopstest\\workspace
             project: MyWebProj
             suite: Tests\test1.testsuite
