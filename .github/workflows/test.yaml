@@ -10,10 +10,10 @@ jobs:
          - name: Execute Test
            uses: HCL-TECH-SOFTWARE/onetest-server-action@main
            with:
-            serverUrl: https://10.190.97.68.nip.io/test/
-            offlineToken: eyJhbGciOiJIUzUxMiIsInR5cCIgOiAiSldUIiwia2lkIiA6ICJkYmU2Y2I2My0yMTdmLTRmODYtOGZlYi1jYzczOWNkNjRkMGUifQ.eyJpYXQiOjE3OTEyMDM1MTksImp0aSI6IjAxNzM1ZWZmLTBkM2QtMzQzNS1hMDE5LTY3ZTEwOWRmNjcwZiIsImlzcyI6Imh0dHBzOi8vMTAuMTkwLjk3LjY4Lm5pcC5pby9hdXRoL3JlYWxtcy9wbGF0Zm9ybSIsImF1ZCI6Imh0dHBzOi8vMTAuMTkwLjk3LjY4Lm5pcC5pby9hdXRoL3JlYWxtcy9wbGF0Zm9ybSIsInN1YiI6ImVkYjJkM2E2LTRjMDQtNDJkMy1iYzQ2LTAyMDY1MDAwMTczYiIsInR5cCI6Ik9mZmxpbmUiLCJhenAiOiJ0ZXN0c2VydmVyIiwic2lkIjoiV2w3UXRyWWJGaTBIYTNzS250ejl1ZmxzIiwic2NvcGUiOiJvZmZsaW5lX2FjY2VzcyByb2xlcyBwcm9maWxlIHdlYi1vcmlnaW5zIGFjciBzZXJ2aWNlX2FjY291bnQgZW1haWwgYmFzaWMiLCJhdWRfeCI6ImFjY291bnQiLCJwcm92IjoiZGVmYXVsdCJ9.XGI85jK9sXf_S05XFfDvSQv4zdO7O1gEZZzv3nbulYppbVDFV8cMfoLIM1CkkwK6_XrXQUvUnfvMV0pUPpqvng
+            serverUrl: https://master-hcl.tp-k8s.nonprod.hclpnp.com/test
+            offlineToken: eyJhbGciOiJIUzUxMiIsInR5cCIgOiAiSldUIiwia2lkIiA6ICJlNzM5ZWRiOC1hZWMzLTQ0Y2QtYTBjZS03MGE0MTQwYjZlN2QifQ.eyJleHAiOjE3OTk1NzA0NTEsImlhdCI6MTc5Njk3ODQ1MSwianRpIjoiZTY4MGI2ZmEtN2FiYS1mZjJiLTZhMzktYTVlNjgxZjUxNmNhIiwiaXNzIjoiaHR0cHM6Ly9tYXN0ZXItaGNsLnRwLWs4cy5ub25wcm9kLmhjbHBucC5jb20vYXV0aC9yZWFsbXMvcGxhdGZvcm0iLCJhdWQiOiJodHRwczovL21hc3Rlci1oY2wudHAtazhzLm5vbnByb2QuaGNscG5wLmNvbS9hdXRoL3JlYWxtcy9wbGF0Zm9ybSIsInN1YiI6IjVkMzJhOTk5LTAzMGYtNGQ5MS1iNTY0LTQzMzQ3YmVkOWQ2ZSIsInR5cCI6Ik9mZmxpbmUiLCJhenAiOiJ0ZXN0c2VydmVyIiwic2lkIjoiVXNUbjlGeXhYQjlQMVJqWlVQelpreFJsIiwic2NvcGUiOiJ3ZWItb3JpZ2lucyBiYXNpYyByb2xlcyBvZmZsaW5lX2FjY2VzcyBzZXJ2aWNlX2FjY291bnQgZW1haWwgYWNyIHByb2ZpbGUiLCJhdWRfeCI6ImFjY291bnQiLCJwcm92IjoiZGVmYXVsdCJ9.ksvxMgDjojCVPvxXbZs3lINavbn8j0YgwnDX8pnh2Ks7TLeRQL70uwrO0xnQYi-nPT6Gm79l97-BB0Wu9fDRKg
             teamspace: Initial Team Space
-            project: Anshul_SVT
-            branch: AnsFT
-            assetId: 2ff1840b54f05ddcc279c03ffaabb8199d50613c950191f0cfa700baf57319cf
+            project: Project3
+            branch: master
+            assetId: 2a960a7cef16e32b72e45edd4db070152a66109bd525d6c500c165a6e76f832d
             resultProperties: url= ;id=1
