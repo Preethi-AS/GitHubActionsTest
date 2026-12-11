@@ -12,6 +12,7 @@ jobs:
            with:
             serverUrl: https://10.115.156.133.nip.io/test/
             offlineToken: eyJhbGciOiJIUzUxMiIsInR5cCIgOiAiSldUIiwia2lkIiA6ICJiZmZlMGQ1MC01NmMyLTQ1ZWMtYTgxMy0wNjVhYmU3MzZlMjYifQ.eyJleHAiOjE3OTk1NzA3MTQsImlhdCI6MTc5Njk3ODcxNCwianRpIjoiNmI2MWM0YzYtYjdlZi04YmQ3LTZlYTYtYjk4N2RjMWJmNDUzIiwiaXNzIjoiaHR0cHM6Ly8xMC4xMTUuMTU2LjEzMy5uaXAuaW8vYXV0aC9yZWFsbXMvcGxhdGZvcm0iLCJhdWQiOiJodHRwczovLzEwLjExNS4xNTYuMTMzLm5pcC5pby9hdXRoL3JlYWxtcy9wbGF0Zm9ybSIsInN1YiI6IjNkNjY5YmFiLTI1ZWYtNDNhNC1iZDJhLTY4NTRjYjJhZjkyMiIsInR5cCI6Ik9mZmxpbmUiLCJhenAiOiJ0ZXN0c2VydmVyIiwic2lkIjoiOG9yTUdmOV9vck5vZ0daZy0ySDVjMFp4Iiwic2NvcGUiOiJwcm9maWxlIGFjciBzZXJ2aWNlX2FjY291bnQgb2ZmbGluZV9hY2Nlc3Mgcm9sZXMgYmFzaWMgd2ViLW9yaWdpbnMgZW1haWwiLCJhdWRfeCI6ImFjY291bnQiLCJwcm92IjoiZGVmYXVsdCJ9.n9YoRkbUkKhhlQSsjm-wGkcwXhEbP3I6n49X8JMsc_sfNFxHVU1Y_l4C_W4Re0dM3w0tJpHx2ThE6Uwb_PebZQ
+            teamspace: Initial Team Space
             project: Project3
             branch: master
             assetId: d2f2e0073ff35ffadc2ad1c06f0f2711d80b1301e2a958b4a1e37e10e58b2d83
